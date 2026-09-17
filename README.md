@@ -14,4 +14,4 @@
 This repository stores assignments, projects, and documentation for the CI001 course.
 
 ## GitHub Pages Site
-Visit my personal website: [https://yoyo0201.github.io/](https://yoyo0201.github.io/)
+Visit my personal website: [https://github.com/yoyo0201](https://github.com/yoyo0201)
