@@ -1,4 +1,4 @@
-# Code Review Report: [Platform] [Problem ID] - [Problem Title]
+# Code Review Report: UVa 10055 - Hashmat the brave warrior
 
 Use this template to document your problem-solving process and identify concrete improvements. Write clearly, use your own words, and focus on evidence from your code and tests. Complete the final re-review checklist before submitting the report.
 
