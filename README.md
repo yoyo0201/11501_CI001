@@ -27,24 +27,24 @@ Explain how you thought about the problem and how you decided on your final appr
 ### Initial Thoughts
 
 - What was your first idea?
-
 因為範例輸入有3行，寫了for迴圈讀取三次a,b，再用if-else判斷大小後相減輸出。
 
 - What difficulty, risk, or ambiguity did you notice at the beginning?
  
 測資不一定只有三筆、換行寫成"/n"
-
 - Why was the initial idea insufficient or inefficient?
  
 for迴圈無法讀取多筆測資
-
 ### Final Strategy
 
 - What method did you finally use?
+
 把for迴圈改成while(cin>>a>>b)，把換行改成endl
 - Why does this method work?
+
 while(cin>>a>>b)可以不斷讀取數值直到EOF
 - What edge cases did you consider?
+
 兩數相等
 
 ### Complexity Analysis
